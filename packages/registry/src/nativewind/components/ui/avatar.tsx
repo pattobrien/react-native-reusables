@@ -1,5 +1,5 @@
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as AvatarPrimitive from '@rn-primitives/avatar';
+import * as AvatarPrimitive from '@pattobrien/rn-primitives-avatar';
 
 function Avatar({
   className,

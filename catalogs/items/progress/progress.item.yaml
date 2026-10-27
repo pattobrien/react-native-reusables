@@ -41,8 +41,8 @@ targets:
             - name: nativewind
               minVersion: 4.2.2
               reason: styling engine this version of the file is written for
-            - name: "@rn-primitives/progress"
-              version: 1.5.2
+            - name: "@pattobrien/rn-primitives-progress"
+              version: 1.5.3-fork.1
             - name: react-native-reanimated
               version: 4.3.1
               reason: native enter and exit animations
@@ -60,8 +60,8 @@ targets:
             - name: uniwind
               minVersion: 1.6.3
               reason: styling engine this version of the file is written for
-            - name: "@rn-primitives/progress"
-              version: 1.5.2
+            - name: "@pattobrien/rn-primitives-progress"
+              version: 1.5.3-fork.1
             - name: react-native-reanimated
               version: 4.3.1
               reason: native enter and exit animations

@@ -1,5 +1,5 @@
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as LabelPrimitive from '@rn-primitives/label';
+import * as LabelPrimitive from '@pattobrien/rn-primitives-label';
 import { Platform } from 'react-native';
 
 function Label({

@@ -8,7 +8,7 @@ import {
 } from '@/registry/nativewind/components/ui/popover';
 import { Text } from '@/registry/nativewind/components/ui/text';
 import { cn } from '@/registry/nativewind/lib/utils';
-import type { TriggerRef } from '@rn-primitives/popover';
+import type { TriggerRef } from '@pattobrien/rn-primitives-popover';
 import { LogOutIcon, PlusIcon, SettingsIcon } from 'lucide-react-native';
 import * as React from 'react';
 import { View } from 'react-native';

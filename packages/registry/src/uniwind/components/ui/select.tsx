@@ -2,7 +2,7 @@ import { Icon } from '@/registry/uniwind/components/ui/icon';
 import { NativeOnlyAnimatedView } from '@/registry/uniwind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/uniwind/components/ui/text';
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as SelectPrimitive from '@rn-primitives/select';
+import * as SelectPrimitive from '@pattobrien/rn-primitives-select';
 import { Check, ChevronDown, ChevronDownIcon, ChevronUpIcon } from 'lucide-react-native';
 import * as React from 'react';
 import { Platform, StyleSheet, View } from 'react-native';

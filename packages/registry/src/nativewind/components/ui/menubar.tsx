@@ -2,8 +2,8 @@ import { Icon } from '@/registry/nativewind/components/ui/icon';
 import { NativeOnlyAnimatedView } from '@/registry/nativewind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/nativewind/components/ui/text';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as MenubarPrimitive from '@rn-primitives/menubar';
-import { Portal } from '@rn-primitives/portal';
+import * as MenubarPrimitive from '@pattobrien/rn-primitives-menubar';
+import { Portal } from '@pattobrien/rn-primitives-portal';
 import { Check, ChevronDown, ChevronRight, ChevronUp } from 'lucide-react-native';
 import * as React from 'react';
 import {

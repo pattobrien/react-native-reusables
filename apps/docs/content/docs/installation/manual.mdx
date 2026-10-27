@@ -41,12 +41,12 @@ Run `init` to start a new Expo project, or follow the manual steps to set up an 
       Add the following dependencies to your project:
 
       ```
-      npx expo install tailwindcss-animate class-variance-authority clsx tailwind-merge @rn-primitives/portal
+      npx expo install tailwindcss-animate class-variance-authority clsx tailwind-merge @pattobrien/rn-primitives-portal@1.5.3-fork.1
       ```
     </Step>
     <Step>
       ### Add the Portal Host to your root layout
-      Render the `PortalHost` from [`@rn-primitives/portal`](https://rnprimitives.com/portal) in your root layout. Place it as the last child of your providers. This is where your components that use the `Portal` will be rendered (e.g. `DropdownMenu`, `Tooltip`, `Popover`, etc.).
+      Render the `PortalHost` from [`@pattobrien/rn-primitives-portal`](https://rnprimitives.com/portal) in your root layout. Place it as the last child of your providers. This is where your components that use the `Portal` will be rendered (e.g. `DropdownMenu`, `Tooltip`, `Popover`, etc.).
 
       ```diff title="app/_layout.tsx"
        <ThemeProvider value={NAV_THEME[colorScheme]}>

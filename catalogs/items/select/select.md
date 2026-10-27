@@ -65,7 +65,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { cn } from '@/lib/utils';
-import type { TriggerRef } from '@rn-primitives/select';
+import type { TriggerRef } from '@pattobrien/rn-primitives-select';
 import * as React from 'react';
 import { Platform } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
@@ -148,7 +148,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import type { TriggerRef } from '@rn-primitives/select';
+import type { TriggerRef } from '@pattobrien/rn-primitives-select';
 import * as React from 'react';
 import { Platform } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

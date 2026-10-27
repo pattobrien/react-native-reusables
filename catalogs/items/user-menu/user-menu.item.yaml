@@ -80,8 +80,8 @@ targets:
                   - name: "@clerk/expo"
                     minVersion: 3.2.7
                     reason: Clerk hooks that power the sign-in logic
-                  - name: "@rn-primitives/popover"
-                    version: 1.5.2
+                  - name: "@pattobrien/rn-primitives-popover"
+                    version: 1.5.3-fork.1
                   - name: lucide-react-native
                     minVersion: 0.577.0
                     reason: icon set rendered through the Icon component

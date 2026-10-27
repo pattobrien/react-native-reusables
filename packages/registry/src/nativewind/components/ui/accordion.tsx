@@ -1,7 +1,7 @@
 import { Icon } from '@/registry/nativewind/components/ui/icon';
 import { TextClassContext } from '@/registry/nativewind/components/ui/text';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as AccordionPrimitive from '@rn-primitives/accordion';
+import * as AccordionPrimitive from '@pattobrien/rn-primitives-accordion';
 import { ChevronDown } from 'lucide-react-native';
 import { Platform, Pressable, View } from 'react-native';
 import Animated, {

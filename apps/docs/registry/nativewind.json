@@ -19,7 +19,7 @@
         "https://reactnativereusables.com/r/nativewind/text.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/accordion"]
+      "dependencies": ["@pattobrien/rn-primitives-accordion@1.5.3-fork.1"]
     },
     {
       "name": "alert",
@@ -55,7 +55,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/text.json"
       ],
-      "dependencies": ["@rn-primitives/alert-dialog"]
+      "dependencies": ["@pattobrien/rn-primitives-alert-dialog@1.5.3-fork.1"]
     },
     {
       "name": "aspect-ratio",
@@ -69,7 +69,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/aspect-ratio"]
+      "dependencies": ["@pattobrien/rn-primitives-aspect-ratio@1.5.3-fork.1"]
     },
     {
       "name": "avatar",
@@ -83,7 +83,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/avatar"]
+      "dependencies": ["@pattobrien/rn-primitives-avatar@1.5.3-fork.1"]
     },
     {
       "name": "badge",
@@ -98,7 +98,7 @@
         }
       ],
       "registryDependencies": ["https://reactnativereusables.com/r/nativewind/text.json"],
-      "dependencies": ["@rn-primitives/slot"]
+      "dependencies": ["@pattobrien/rn-primitives-slot@1.5.3-fork.1"]
     },
     {
       "name": "button",
@@ -141,7 +141,7 @@
         }
       ],
       "registryDependencies": ["https://reactnativereusables.com/r/nativewind/icon.json"],
-      "dependencies": ["@rn-primitives/checkbox"]
+      "dependencies": ["@pattobrien/rn-primitives-checkbox@1.5.3-fork.1"]
     },
     {
       "name": "collapsible",
@@ -155,7 +155,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/collapsible"]
+      "dependencies": ["@pattobrien/rn-primitives-collapsible@1.5.3-fork.1"]
     },
     {
       "name": "context-menu",
@@ -174,7 +174,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/context-menu"]
+      "dependencies": ["@pattobrien/rn-primitives-context-menu@1.5.3-fork.1"]
     },
     {
       "name": "dialog",
@@ -193,7 +193,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/dialog"]
+      "dependencies": ["@pattobrien/rn-primitives-dialog@1.5.3-fork.1"]
     },
     {
       "name": "dropdown-menu",
@@ -212,7 +212,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/dropdown-menu"]
+      "dependencies": ["@pattobrien/rn-primitives-dropdown-menu@1.5.3-fork.1"]
     },
     {
       "name": "hover-card",
@@ -230,7 +230,7 @@
         "https://reactnativereusables.com/r/nativewind/text.json",
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json"
       ],
-      "dependencies": ["@rn-primitives/hover-card"]
+      "dependencies": ["@pattobrien/rn-primitives-hover-card@1.5.3-fork.1"]
     },
     {
       "name": "icon",
@@ -270,7 +270,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/label"]
+      "dependencies": ["@pattobrien/rn-primitives-label@1.5.3-fork.1"]
     },
     {
       "name": "menubar",
@@ -289,7 +289,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/menubar"]
+      "dependencies": ["@pattobrien/rn-primitives-menubar@1.5.3-fork.1"]
     },
     {
       "name": "native-only-animated-view",
@@ -320,7 +320,7 @@
         "https://reactnativereusables.com/r/nativewind/text.json",
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json"
       ],
-      "dependencies": ["@rn-primitives/popover"]
+      "dependencies": ["@pattobrien/rn-primitives-popover@1.5.3-fork.1"]
     },
     {
       "name": "progress",
@@ -334,7 +334,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/progress"]
+      "dependencies": ["@pattobrien/rn-primitives-progress@1.5.3-fork.1"]
     },
     {
       "name": "radio-group",
@@ -348,7 +348,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/radio-group"]
+      "dependencies": ["@pattobrien/rn-primitives-radio-group@1.5.3-fork.1"]
     },
     {
       "name": "select",
@@ -367,7 +367,7 @@
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/select"]
+      "dependencies": ["@pattobrien/rn-primitives-select@1.5.3-fork.1"]
     },
     {
       "name": "separator",
@@ -381,7 +381,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/separator"]
+      "dependencies": ["@pattobrien/rn-primitives-separator@1.5.3-fork.1"]
     },
     {
       "name": "skeleton",
@@ -408,7 +408,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/switch"]
+      "dependencies": ["@pattobrien/rn-primitives-switch@1.5.3-fork.1"]
     },
     {
       "name": "tabs",
@@ -423,7 +423,7 @@
         }
       ],
       "registryDependencies": ["https://reactnativereusables.com/r/nativewind/text.json"],
-      "dependencies": ["@rn-primitives/tabs"]
+      "dependencies": ["@pattobrien/rn-primitives-tabs@1.5.3-fork.1"]
     },
     {
       "name": "text",
@@ -437,7 +437,7 @@
           "type": "registry:ui"
         }
       ],
-      "dependencies": ["@rn-primitives/slot"]
+      "dependencies": ["@pattobrien/rn-primitives-slot@1.5.3-fork.1"]
     },
     {
       "name": "textarea",
@@ -468,7 +468,7 @@
         "https://reactnativereusables.com/r/nativewind/text.json",
         "https://reactnativereusables.com/r/nativewind/icon.json"
       ],
-      "dependencies": ["@rn-primitives/toggle"]
+      "dependencies": ["@pattobrien/rn-primitives-toggle@1.5.3-fork.1"]
     },
     {
       "name": "toggle-group",
@@ -487,7 +487,7 @@
         "https://reactnativereusables.com/r/nativewind/icon.json",
         "https://reactnativereusables.com/r/nativewind/toggle.json"
       ],
-      "dependencies": ["@rn-primitives/toggle-group"]
+      "dependencies": ["@pattobrien/rn-primitives-toggle-group@1.5.3-fork.1"]
     },
     {
       "name": "tooltip",
@@ -505,7 +505,7 @@
         "https://reactnativereusables.com/r/nativewind/text.json",
         "https://reactnativereusables.com/r/nativewind/native-only-animated-view.json"
       ],
-      "dependencies": ["@rn-primitives/tooltip"]
+      "dependencies": ["@pattobrien/rn-primitives-tooltip@1.5.3-fork.1"]
     },
     {
       "name": "sign-in-form",

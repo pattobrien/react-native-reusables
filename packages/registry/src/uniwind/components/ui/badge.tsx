@@ -1,6 +1,6 @@
 import { TextClassContext } from '@/registry/uniwind/components/ui/text';
 import { cn } from '@/registry/uniwind/lib/utils';
-import { Slot } from '@rn-primitives/slot';
+import { Slot } from '@pattobrien/rn-primitives-slot';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { Platform, View } from 'react-native';
 

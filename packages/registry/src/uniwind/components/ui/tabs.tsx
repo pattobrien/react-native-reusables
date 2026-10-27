@@ -1,6 +1,6 @@
 import { TextClassContext } from '@/registry/uniwind/components/ui/text';
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as TabsPrimitive from '@rn-primitives/tabs';
+import * as TabsPrimitive from '@pattobrien/rn-primitives-tabs';
 import { Platform } from 'react-native';
 
 function Tabs({

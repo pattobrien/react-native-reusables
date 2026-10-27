@@ -8,7 +8,7 @@ import {
   SelectValue,
 } from '@/registry/nativewind/components/ui/select';
 import { cn } from '@/registry/nativewind/lib/utils';
-import type { TriggerRef } from '@rn-primitives/select';
+import type { TriggerRef } from '@pattobrien/rn-primitives-select';
 import * as React from 'react';
 import { Platform } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';

@@ -1,5 +1,5 @@
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as SeparatorPrimitive from '@rn-primitives/separator';
+import * as SeparatorPrimitive from '@pattobrien/rn-primitives-separator';
 
 function Separator({
   className,

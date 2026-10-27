@@ -1,7 +1,7 @@
 import { NativeOnlyAnimatedView } from '@/registry/nativewind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/nativewind/components/ui/text';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as TooltipPrimitive from '@rn-primitives/tooltip';
+import * as TooltipPrimitive from '@pattobrien/rn-primitives-tooltip';
 import * as React from 'react';
 import { Platform, StyleSheet } from 'react-native';
 import { FadeInDown, FadeInUp, FadeOut, ReduceMotion } from 'react-native-reanimated';

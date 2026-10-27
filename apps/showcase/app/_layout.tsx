@@ -2,7 +2,7 @@ import '../global.css';
 
 import { Text } from '@/registry/nativewind/components/ui/text';
 import { ThemeProvider } from 'expo-router/react-navigation';
-import { PortalHost } from '@rn-primitives/portal';
+import { PortalHost } from '@pattobrien/rn-primitives-portal';
 import { HeaderRightView } from '@showcase/components/header-right-view';
 import { useGeistFont } from '@showcase/hooks/use-geist-font';
 import { useWebColorSchemeSync } from '@showcase/hooks/use-web-color-scheme-sync';

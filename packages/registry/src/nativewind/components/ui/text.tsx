@@ -1,5 +1,5 @@
 import { cn } from '@/registry/nativewind/lib/utils';
-import { Slot } from '@rn-primitives/slot';
+import { Slot } from '@pattobrien/rn-primitives-slot';
 import { cva, type VariantProps } from 'class-variance-authority';
 import * as React from 'react';
 import { Platform, Text as RNText, type Role } from 'react-native';

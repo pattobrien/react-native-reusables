@@ -1,7 +1,7 @@
 import { Icon } from '@/registry/nativewind/components/ui/icon';
 import { NativeOnlyAnimatedView } from '@/registry/nativewind/components/ui/native-only-animated-view';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as DialogPrimitive from '@rn-primitives/dialog';
+import * as DialogPrimitive from '@pattobrien/rn-primitives-dialog';
 import { X } from 'lucide-react-native';
 import * as React from 'react';
 import { Platform, Text, View, type GestureResponderEvent, type ViewProps } from 'react-native';

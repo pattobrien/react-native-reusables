@@ -45,8 +45,8 @@ targets:
             - name: nativewind
               minVersion: 4.2.2
               reason: styling engine this version of the file is written for
-            - name: "@rn-primitives/select"
-              version: 1.5.2
+            - name: "@pattobrien/rn-primitives-select"
+              version: 1.5.3-fork.1
             - name: lucide-react-native
               minVersion: 0.577.0
               reason: icon set rendered through the Icon component
@@ -70,8 +70,8 @@ targets:
             - name: uniwind
               minVersion: 1.6.3
               reason: styling engine this version of the file is written for
-            - name: "@rn-primitives/select"
-              version: 1.5.2
+            - name: "@pattobrien/rn-primitives-select"
+              version: 1.5.3-fork.1
             - name: lucide-react-native
               minVersion: 0.577.0
               reason: icon set rendered through the Icon component

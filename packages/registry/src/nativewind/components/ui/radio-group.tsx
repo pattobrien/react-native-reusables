@@ -1,5 +1,5 @@
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as RadioGroupPrimitive from '@rn-primitives/radio-group';
+import * as RadioGroupPrimitive from '@pattobrien/rn-primitives-radio-group';
 import { Platform } from 'react-native';
 
 function RadioGroup({

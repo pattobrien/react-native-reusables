@@ -2,7 +2,7 @@ import { buttonTextVariants, buttonVariants } from '@/registry/uniwind/component
 import { NativeOnlyAnimatedView } from '@/registry/uniwind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/uniwind/components/ui/text';
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as AlertDialogPrimitive from '@rn-primitives/alert-dialog';
+import * as AlertDialogPrimitive from '@pattobrien/rn-primitives-alert-dialog';
 import * as React from 'react';
 import { Platform, View, type ViewProps } from 'react-native';
 import { FadeIn, FadeOut, ReduceMotion } from 'react-native-reanimated';

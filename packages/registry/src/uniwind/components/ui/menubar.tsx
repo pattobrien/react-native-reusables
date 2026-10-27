@@ -2,8 +2,8 @@ import { Icon } from '@/registry/uniwind/components/ui/icon';
 import { NativeOnlyAnimatedView } from '@/registry/uniwind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/uniwind/components/ui/text';
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as MenubarPrimitive from '@rn-primitives/menubar';
-import { Portal } from '@rn-primitives/portal';
+import * as MenubarPrimitive from '@pattobrien/rn-primitives-menubar';
+import { Portal } from '@pattobrien/rn-primitives-portal';
 import { Check, ChevronDown, ChevronRight, ChevronUp } from 'lucide-react-native';
 import * as React from 'react';
 import {

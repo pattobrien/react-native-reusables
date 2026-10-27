@@ -1,5 +1,5 @@
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as SwitchPrimitives from '@rn-primitives/switch';
+import * as SwitchPrimitives from '@pattobrien/rn-primitives-switch';
 import { Platform } from 'react-native';
 
 function Switch({

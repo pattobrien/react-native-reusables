@@ -1,7 +1,7 @@
 import { NativeOnlyAnimatedView } from '@/registry/nativewind/components/ui/native-only-animated-view';
 import { TextClassContext } from '@/registry/nativewind/components/ui/text';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as HoverCardPrimitive from '@rn-primitives/hover-card';
+import * as HoverCardPrimitive from '@pattobrien/rn-primitives-hover-card';
 import * as React from 'react';
 import { Platform, StyleSheet } from 'react-native';
 import { FadeIn, FadeOut, ReduceMotion } from 'react-native-reanimated';

@@ -2,7 +2,7 @@ import { Icon } from '@/registry/nativewind/components/ui/icon';
 import { TextClassContext } from '@/registry/nativewind/components/ui/text';
 import { toggleVariants } from '@/registry/nativewind/components/ui/toggle';
 import { cn } from '@/registry/nativewind/lib/utils';
-import * as ToggleGroupPrimitive from '@rn-primitives/toggle-group';
+import * as ToggleGroupPrimitive from '@pattobrien/rn-primitives-toggle-group';
 import type { VariantProps } from 'class-variance-authority';
 import * as React from 'react';
 import { Platform } from 'react-native';

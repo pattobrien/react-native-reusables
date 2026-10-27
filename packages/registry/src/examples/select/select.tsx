@@ -7,7 +7,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/registry/nativewind/components/ui/select';
-import type { TriggerRef } from '@rn-primitives/select';
+import type { TriggerRef } from '@pattobrien/rn-primitives-select';
 import * as React from 'react';
 import { Platform } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

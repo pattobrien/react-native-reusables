@@ -1,5 +1,5 @@
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as ProgressPrimitive from '@rn-primitives/progress';
+import * as ProgressPrimitive from '@pattobrien/rn-primitives-progress';
 import { Platform, View } from 'react-native';
 import Animated, {
   Extrapolation,

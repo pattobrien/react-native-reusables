@@ -1,6 +1,6 @@
 import { Icon } from '@/registry/uniwind/components/ui/icon';
 import { cn } from '@/registry/uniwind/lib/utils';
-import * as CheckboxPrimitive from '@rn-primitives/checkbox';
+import * as CheckboxPrimitive from '@pattobrien/rn-primitives-checkbox';
 import { Check } from 'lucide-react-native';
 import { Platform } from 'react-native';
 
