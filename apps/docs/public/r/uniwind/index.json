@@ -7,7 +7,7 @@
     "author": "@mrzachnugent",
     "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
     "dependencies": [
-      "@rn-primitives/accordion"
+      "@pattobrien/rn-primitives-accordion@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -46,7 +46,7 @@
     "author": "@mrzachnugent",
     "description": "A modal dialog that interrupts the user with important content and expects a response.",
     "dependencies": [
-      "@rn-primitives/alert-dialog"
+      "@pattobrien/rn-primitives-alert-dialog@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/button.json",
@@ -68,7 +68,7 @@
     "author": "@mrzachnugent",
     "description": "Displays content within a desired ratio.",
     "dependencies": [
-      "@rn-primitives/aspect-ratio"
+      "@pattobrien/rn-primitives-aspect-ratio@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -85,7 +85,7 @@
     "author": "@mrzachnugent",
     "description": "An image element with a fallback for representing the user.",
     "dependencies": [
-      "@rn-primitives/avatar"
+      "@pattobrien/rn-primitives-avatar@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -102,7 +102,7 @@
     "author": "@mrzachnugent",
     "description": "Displays a badge or a component that looks like a badge.",
     "dependencies": [
-      "@rn-primitives/slot"
+      "@pattobrien/rn-primitives-slot@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json"
@@ -156,7 +156,7 @@
     "author": "@mrzachnugent",
     "description": "A control that allows the user to toggle between checked and not checked.",
     "dependencies": [
-      "@rn-primitives/checkbox"
+      "@pattobrien/rn-primitives-checkbox@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/icon.json"
@@ -176,7 +176,7 @@
     "author": "@mrzachnugent",
     "description": "A control that allows the user to toggle between checked and not checked.",
     "dependencies": [
-      "@rn-primitives/collapsible"
+      "@pattobrien/rn-primitives-collapsible@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -193,7 +193,7 @@
     "author": "@mrzachnugent",
     "description": "Displays a menu to the user — such as a set of actions or functions — triggered by a button.",
     "dependencies": [
-      "@rn-primitives/context-menu"
+      "@pattobrien/rn-primitives-context-menu@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -215,7 +215,7 @@
     "author": "@mrzachnugent",
     "description": "A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.",
     "dependencies": [
-      "@rn-primitives/dialog"
+      "@pattobrien/rn-primitives-dialog@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -237,7 +237,7 @@
     "author": "@mrzachnugent",
     "description": "Displays a menu to the user — such as a set of actions or functions — triggered by a button.",
     "dependencies": [
-      "@rn-primitives/dropdown-menu"
+      "@pattobrien/rn-primitives-dropdown-menu@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -259,7 +259,7 @@
     "author": "@mrzachnugent",
     "description": "For sighted users to preview content available behind a link.",
     "dependencies": [
-      "@rn-primitives/hover-card"
+      "@pattobrien/rn-primitives-hover-card@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -308,7 +308,7 @@
     "author": "@mrzachnugent",
     "description": "Renders an accessible label associated with controls.",
     "dependencies": [
-      "@rn-primitives/label"
+      "@pattobrien/rn-primitives-label@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -325,7 +325,7 @@
     "author": "@mrzachnugent",
     "description": "A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.",
     "dependencies": [
-      "@rn-primitives/menubar"
+      "@pattobrien/rn-primitives-menubar@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -361,7 +361,7 @@
     "author": "@mrzachnugent",
     "description": "Displays rich content in a portal, triggered by a button.",
     "dependencies": [
-      "@rn-primitives/popover"
+      "@pattobrien/rn-primitives-popover@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -382,7 +382,7 @@
     "author": "@mrzachnugent",
     "description": "Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
     "dependencies": [
-      "@rn-primitives/progress"
+      "@pattobrien/rn-primitives-progress@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -399,7 +399,7 @@
     "author": "@mrzachnugent",
     "description": "A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time.",
     "dependencies": [
-      "@rn-primitives/radio-group"
+      "@pattobrien/rn-primitives-radio-group@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -416,7 +416,7 @@
     "author": "@mrzachnugent",
     "description": "Displays a list of options for the user to pick from—triggered by a button.",
     "dependencies": [
-      "@rn-primitives/select"
+      "@pattobrien/rn-primitives-select@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -438,7 +438,7 @@
     "author": "@mrzachnugent",
     "description": "Visually or semantically separates content.",
     "dependencies": [
-      "@rn-primitives/separator"
+      "@pattobrien/rn-primitives-separator@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -469,7 +469,7 @@
     "author": "@mrzachnugent",
     "description": "A control that allows the user to toggle between checked and not checked.",
     "dependencies": [
-      "@rn-primitives/switch"
+      "@pattobrien/rn-primitives-switch@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -486,7 +486,7 @@
     "author": "@mrzachnugent",
     "description": "A set of layered sections of content—known as tab panels—that are displayed one at a time.",
     "dependencies": [
-      "@rn-primitives/tabs"
+      "@pattobrien/rn-primitives-tabs@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json"
@@ -506,7 +506,7 @@
     "author": "@mrzachnugent",
     "description": "A component for displaying text.",
     "dependencies": [
-      "@rn-primitives/slot"
+      "@pattobrien/rn-primitives-slot@1.5.3-fork.1"
     ],
     "files": [
       {
@@ -537,7 +537,7 @@
     "author": "@mrzachnugent",
     "description": "A two-state button that can be either on or off.",
     "dependencies": [
-      "@rn-primitives/toggle"
+      "@pattobrien/rn-primitives-toggle@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -558,7 +558,7 @@
     "author": "@mrzachnugent",
     "description": "A set of two-state buttons that can be toggled on or off.",
     "dependencies": [
-      "@rn-primitives/toggle-group"
+      "@pattobrien/rn-primitives-toggle-group@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
@@ -580,7 +580,7 @@
     "author": "@mrzachnugent",
     "description": "A popup that displays information related to an element when the element receives keyboard focus, the mouse hovers over it, or when it is pressed.",
     "dependencies": [
-      "@rn-primitives/tooltip"
+      "@pattobrien/rn-primitives-tooltip@1.5.3-fork.1"
     ],
     "registryDependencies": [
       "https://raw.githubusercontent.com/pattobrien/react-native-reusables/main/apps/docs/public/r/uniwind/styles/new-york-v4/text.json",
